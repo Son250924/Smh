@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">Nhà Của Xơn</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Đăng nhập để sử dụng hệ thống</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="login_error_empty">Vui lòng nhập email và mật khẩu</string>
+    <string name="login_error_invalid">Email hoặc mật khẩu không đúng</string>
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="logout_confirm">Bạn có chắc muốn đăng xuất?</string>
+    <string name="logout_yes">Đăng xuất</string>
+    <string name="logout_no">Hủy</string>
+    <string name="title_home">Trang chủ</string>
+    <string name="title_dashboard">Điều khiển</string>
+    <string name="title_notifications">Cảnh báo</string>
+    <string name="auto_mode">Bảo mật cửa cổng</string>
+    <string name="security_mode">Bảo mật cửa cổng</string>
+    
+    <!-- Face Registration -->
+    <string name="title_face_registration">Đăng ký mặt</string>
+    <string name="title_registered_faces">Khuôn mặt đã đăng ký</string>
+    <string name="button_take_photo">Chụp ảnh</string>
+    <string name="button_select_image">Chọn ảnh từ thư viện</string>
+    <string name="button_register_face">Đăng ký khuôn mặt</string>
+    <string name="button_view_registered">Xem danh sách</string>
+    <string name="hint_enter_name">Nhập tên người dùng</string>
+    <string name="image_preview">Preview ảnh đã chụp</string>
+    <string name="message_registering">Đang đăng ký...</string>
+    <string name="message_success">Đăng ký thành công!</string>
+    <string name="message_failed">Đăng ký thất bại!</string>
+    <string name="message_no_registered_faces">Chưa có khuôn mặt nào được đăng ký</string>
+    <string name="status_pending">Đang chờ xử lý</string>
+    <string name="status_processing">Đang xử lý</string>
+    <string name="status_completed">Đã hoàn thành</string>
+    <string name="face_delete">Xóa khuôn mặt</string>
+    <string name="face_delete_confirm_title">Xác nhận xóa</string>
+    <string name="face_delete_confirm_message">Bạn có chắc muốn xóa khuôn mặt của \"%s\"? Hành động này không thể hoàn tác.</string>
+    <string name="face_delete_confirm_yes">Xóa</string>
+    <string name="face_delete_confirm_no">Hủy</string>
+    <string name="face_delete_success">Đã xóa khuôn mặt thành công</string>
+    <string name="face_delete_error">Lỗi khi xóa khuôn mặt</string>
+    
+    <!-- Settings -->
+    <string name="title_settings">Cài đặt</string>
+    <string name="settings_thresholds_title">Ngưỡng Cảnh Báo</string>
+    <string name="settings_gas_threshold">Ngưỡng khí gas</string>
+    <string name="settings_gas_hint">Điều chỉnh ngưỡng cảnh báo khí gas (0-4095)</string>
+    <string name="settings_temperature_threshold">Ngưỡng nhiệt độ</string>
+    <string name="settings_temperature_hint">Điều chỉnh ngưỡng cảnh báo nhiệt độ (0-50°C)</string>
+    <string name="settings_light_threshold">Ngưỡng ánh sáng</string>
+    <string name="settings_light_hint">Điều chỉnh ngưỡng cảnh báo ánh sáng (0-4095)</string>
+    <string name="settings_appearance_title">Giao Diện</string>
+    <string name="settings_dark_mode">Chế độ tối</string>
+    <string name="settings_language_title">Ngôn Ngữ</string>
+    <string name="settings_language_current">Ngôn ngữ hiện tại</string>
+    <string name="message_threshold_saved">Đã lưu ngưỡng cảnh báo</string>
+    <string name="message_threshold_save_failed">Lỗi lưu ngưỡng cảnh báo</string>
+    
+    <!-- Home Fragment -->
+    <string name="home_welcome">Chào mừng đến với</string>
+    <string name="home_system_name">Hệ Thống Nhà Thông Minh</string>
+    <string name="home_current_environment">📊 Môi Trường Hiện Tại</string>
+    <string name="home_temperature_label">Nhiệt độ</string>
+    <string name="home_humidity_label">Độ ẩm</string>
+    <string name="home_gas_label">Khí gas</string>
+    <string name="home_door_label">Cửa cổng</string>
+    <string name="home_rain_label">Mưa</string>
+    <string name="home_system_status">📈 Trạng Thái Hệ Thống</string>
+    <string name="home_status_safe">An toàn</string>
+    <string name="home_status_normal">Bình thường</string>
+    <string name="home_status_danger">Nguy hiểm</string>
+    <string name="home_status_alert">Cảnh báo</string>
+    <string name="home_rain_yes">Có mưa</string>
+    <string name="home_rain_no">Không mưa</string>
+    
+    <!-- Dashboard Fragment -->
+    <string name="dashboard_title">Điều Khiển Thiết Bị</string>
+    <string name="dashboard_sensor_data">Dữ Liệu Cảm Biến</string>
+    <string name="dashboard_temperature">Nhiệt độ:</string>
+    <string name="dashboard_humidity">Độ ẩm:</string>
+    <string name="dashboard_gas">Khí gas:</string>
+    <string name="dashboard_light">Ánh sáng:</string>
+    <string name="dashboard_motion">Chuyển động:</string>
+    <string name="dashboard_rain">Mưa:</string>
+    <string name="dashboard_control_devices">Điều Khiển Thiết Bị</string>
+    <string name="dashboard_fan">Quạt thông gió</string>
+    <string name="dashboard_window">Cửa sổ</string>
+    <string name="dashboard_door">Cửa chính</string>
+    <string name="dashboard_rain_door">Cửa mưa</string>
+    <string name="dashboard_ceiling_fan">Quạt trần</string>
+    <string name="dashboard_light_device">Đèn</string>
+    <string name="dashboard_motion_yes">Có chuyển động</string>
+    <string name="dashboard_motion_no">Không có chuyển động</string>
+    <string name="dashboard_rain_yes">Có mưa</string>
+    <string name="dashboard_rain_no">Không mưa</string>
+    
+    <!-- Notifications Fragment -->
+    <string name="notifications_title">Cảnh Báo &amp; Thông Báo</string>
+    <string name="notifications_subtitle">Theo dõi tất cả hoạt động của hệ thống</string>
+    <string name="notifications_history">Lịch Sử Cảnh Báo</string>
+    <string name="notifications_select_all">Chọn tất cả</string>
+    <string name="notifications_delete_selected">🗑️ Xóa đã chọn</string>
+    <string name="notifications_empty">📭 Chưa có cảnh báo nào\n\nHệ thống đang hoạt động bình thường</string>
+    
+    <!-- Toast Messages -->
+    <string name="toast_fan_on">Quạt BẬT</string>
+    <string name="toast_fan_off">Quạt TẮT</string>
+    <string name="toast_window_open">Cửa sổ MỞ</string>
+    <string name="toast_window_close">Cửa sổ ĐÓNG</string>
+    <string name="toast_door_open">Cửa chính MỞ</string>
+    <string name="toast_door_close">Cửa chính ĐÓNG</string>
+    <string name="toast_rain_door_open">Cửa mưa MỞ</string>
+    <string name="toast_rain_door_close">Cửa mưa ĐÓNG</string>
+    <string name="toast_security_on">Bảo mật cửa cổng BẬT</string>
+    <string name="toast_security_off">Bảo mật cửa cổng TẮT</string>
+    <string name="toast_ceiling_fan_on">Quạt trần BẬT</string>
+    <string name="toast_ceiling_fan_off">Quạt trần TẮT</string>
+    <string name="toast_light_on">Đèn BẬT</string>
+    <string name="toast_light_off">Đèn TẮT</string>
+</resources>

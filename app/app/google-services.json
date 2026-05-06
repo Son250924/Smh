@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "719068034523",
+    "firebase_url": "https://smarthome-2ebef-default-rtdb.firebaseio.com",
+    "project_id": "smarthome-2ebef",
+    "storage_bucket": "smarthome-2ebef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719068034523:android:aa4acb9a32af6a912ea3fe",
+        "android_client_info": {
+          "package_name": "com.example.smarthome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2DxzaRl_bKTJCqxRDER9BEr9jw2_tDDk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
